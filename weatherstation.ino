@@ -513,7 +513,7 @@ void applySettingsAndExit() {
   rtc.adjust(DateTime(setYear, setMonth, setDay, setHour, setMinute, 0));
 
   display.clearDisplay();
-  display.setTextSize(2);
+  display.setTextSize(1);
   display.setCursor(0, 8);
   display.println("Time Updated!");
   display.display();
